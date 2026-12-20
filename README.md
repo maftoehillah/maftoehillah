@@ -19,5 +19,3 @@ Mahasiswa Informatika di Universitas Nahdlatul Ulama Sidoarjo (UNUSIDA). Saya me
 - **Sedang dipelajari:** keamanan aplikasi web dan Android
 
 ## Portofolio
-
-🌐 [maftoehillah.github.io](https://maftoehillah.github.io)
