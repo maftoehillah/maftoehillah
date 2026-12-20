@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Sabiq Maftuh"/>
+<img src="assets/banner.svg" width="100%" alt="Sabiq Maftuh, IoT, Web, dan Mobile"/>
 
 <img src="assets/skills.svg" width="100%" alt="Skill tree: IoT Embedded Systems, Pemrograman C/C++ dan Akuisisi Sensor, Blynk Dashboard dan Google Apps Script, Web Development, Mobile App Development, Database dan Cloud"/>
 
