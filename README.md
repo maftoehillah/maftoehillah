@@ -7,7 +7,7 @@
 <img src="assets/inventory-v5.svg" width="100%" alt="Inventory: C++, Arduino, ESP8266, Blynk, Flutter, Dart, Firebase, PHP, Laravel, MySQL, Python, Git, Linux"/>
 
 <a href="https://maftoehillah.github.io/sabiqmaftu/">
-  <img src="assets/footer-v5.svg" width="100%" alt="Terima kasih sudah mampir. Kunjungi maftoehillah.github.io/sabiqmaftu"/>
+  <img src="assets/footer-v5.svg" width="100%" alt="Terima kasih sudah mampir">
 </a>
 
 </div>
