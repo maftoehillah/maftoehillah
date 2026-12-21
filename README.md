@@ -16,7 +16,7 @@
 
 <!-- GANTI: USERNAME-KAMU dan EMAIL-KAMU di bawah ini -->
 <a href="https://www.linkedin.com/in/USERNAME-KAMU"><img src="assets/contact-linkedin.svg" width="24%" alt="LinkedIn"/></a>
-<a href="mailto:EMAIL-KAMU"><img src="assets/contact-email.svg" width="24%" alt="Email"/></a>
+<a href="mailto:sabiqmaftu@gmail.com"><img src="assets/contact-email.svg" width="24%" alt="Email"/></a>
 
 </div>
 
